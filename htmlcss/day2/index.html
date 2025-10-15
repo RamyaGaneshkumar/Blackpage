@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events and Event Handler</title>
+</head>
+<body>
+    <h1 id="pageTitle">Click on Me!</h1>
+    <button id="myButton">hover over Me</button>
+    <script>
+        //Event handler
+        function handleClick(){
+            alert("You Clicked!");
+        }
+        function handleMouseOver(){
+            alert("Mouse Over!");
+        }
+        function handleMouseOut(){
+            console.log("Mouse out of the button!");
+        }
+        function handlePageLoad(){
+            console.log("Page is fullyLoaded.");
+        }
+        //get element and attach event listeners
+        let pageTitle=document.getElementById("pageTitle");
+        let button=document.getElementById("myButton");
+        pageTitle.addEventListener("click",handleClick);
+        button.addEventListener("mouseover",handleMouseOver);
+        button.addEventListener("mouseout",handleMouseOut);
+        //window onload event
+        window.onload=handlePageLoad;
+    </script>
+</body>
+</html>

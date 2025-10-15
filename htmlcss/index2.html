@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript DOM Manipulation</title>
+    <style>
+        .highlight{
+            color:red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="content">
+        <p id="Message">Click the button to change </p>
+        </div>
+       <button onclick="changeMessage()">change Message</button> 
+       <button> Add new Element</button>
+       <script>
+        //function change message content
+        function changeMessage(){
+            function changeMessage(){
+                let messageElement=document.getElementById("Message");
+            }
+    
+        //changetext content
+        messageElement.textContent="Message changed using textContent.";
+        //change inner HTML
+        messageElement.innerHTML="<br>Added using innerHTML.";
+        //apply style
+        messageElement.style.color="blue";
+        messageElement.style.fontSize="1.2em";
+        }
+        
+       </script>
+</body>
+</html>

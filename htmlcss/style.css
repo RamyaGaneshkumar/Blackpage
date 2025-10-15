@@ -1,0 +1,26 @@
+body{
+    background-color: pink;
+}
+.index{
+  color: violet;
+  font-size: large;
+  font-weight: bold;  
+  text-align: center;
+  line-height: 1.5rem;
+  background-color:green;
+  border: 2px solid peru;
+  padding: 10px;
+  padding-top: 6px;
+  margin: 10px;
+}
+.value{
+    font-size: medium;
+    text-align: justify;
+    font-weight: lighter;
+    line-height: 1.3rem;
+    background-color: yellow;
+    border: 2px solid red;
+    padding: 10px;
+    padding-top: 6px;
+    margin: 10px;
+}
